@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Send to DPT-RP1",
+  "version": "1.1",
+  "description": "Send the current web page to your Sony DPT-RP1 as a PDF, with one click. Right-click to choose a folder.",
+  "permissions": ["activeTab", "tabs", "nativeMessaging", "notifications", "debugger", "contextMenus", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Send to DPT-RP1 (right-click to choose folder)",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

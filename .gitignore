@@ -1,0 +1,13 @@
+# Generated at install time
+native-host/run-host.sh
+
+# Python
+__pycache__/
+*.pyc
+
+# Local config & credentials (NEVER commit these)
+.dptrp1/
+*.dat
+
+# macOS
+.DS_Store
